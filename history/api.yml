@@ -1,7 +1,7 @@
 url: https://api.zbj.dk/v1/health/
-status: down
-code: 530
-responseTime: 41
-lastUpdated: 2026-12-08T08:00:21.913Z
+status: up
+code: 200
+responseTime: 584
+lastUpdated: 2026-12-09T01:46:24.871Z
 startTime: 2026-07-23T13:57:04.418Z
 generator: Upptime <https://github.com/upptime/upptime>
